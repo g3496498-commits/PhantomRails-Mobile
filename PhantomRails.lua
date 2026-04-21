@@ -1,4 +1,3 @@
-# PhantomRails Mobile - Main Script
 --[[
     PhantomRails Mobile - Main Entrypoint
     Dead Rails (Android)
